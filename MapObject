@@ -1,0 +1,4 @@
+public interface MapObject {
+    void setName(String name);
+    void showInfo();
+}
