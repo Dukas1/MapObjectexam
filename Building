@@ -1,0 +1,23 @@
+public class Building implements MapObject {
+    private String name;
+    private double height;
+    private String material;
+    private double area;
+
+    public Building(double height, String material, double area) {
+        this.height = height;
+        this.material = material;
+        this.area = area;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void showInfo() {
+        System.out.println("Building: " + name +
+                ", height=" + height +
+                ", material=" + material +
+                ", area=" + area);
+    }
+}
